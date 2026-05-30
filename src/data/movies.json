@@ -16,7 +16,7 @@
       "rating": 6.9,
       "year": "2026",
       "description": "High school student Polina is saved from bullying at her new school and makes a deal with the main bully Bars: he must pretend to be her boyfriend and protect her, and she must do everything he says. During this game, the couple develops real feelings, but her family and classmates have reasons to separate the lovers.",
-      "isFavorite": false
+      "isFavorite": true
     },
     {
       "id": "4",
@@ -25,7 +25,7 @@
       "rating": 7.3,
       "year": "2025",
       "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
-      "isFavorite": false
+      "isFavorite": true
     },
     {
       "id": "5",
@@ -34,7 +34,7 @@
       "rating": 7,
       "year": "2026",
       "description": "Two colleagues become stranded on a deserted island, the only survivors of a plane crash. On the island, they must overcome past grievances and work together to survive, but ultimately, it's a battle of wills and wits to make it out alive.",
-      "isFavorite": false
+      "isFavorite": true
     },
     {
       "id": "6",
@@ -43,7 +43,7 @@
       "rating": 8.2,
       "year": "2026",
       "description": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.",
-      "isFavorite": false
+      "isFavorite": true
     },
     {
       "id": "7",
