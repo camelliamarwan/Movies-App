@@ -1,13 +1,14 @@
 import { useParams, Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import "./Details.css";
+import { MOVIES_API_URL } from "../config/api";
 
 function Details() {
   const { id } = useParams();
   const [movie, setMovie] = useState(null);
 
   useEffect(() => {
-    fetch(`http://localhost:3000/movies/${id}`)
+    fetch(`${MOVIES_API_URL}/${id}`)
       .then((res) => res.json())
       .then((data) => setMovie(data));
   }, [id]);

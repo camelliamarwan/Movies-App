@@ -9,10 +9,8 @@ function Home() {
   const { movies, isLoading } = useSelector((state) => state.movies);
 
   useEffect(() => {
-  if (movies.length === 0) {
     dispatch(fetchMovies());
-  }
-  }, [dispatch, movies.length]);
+  }, [dispatch]);
 
   if (isLoading) {
     return (

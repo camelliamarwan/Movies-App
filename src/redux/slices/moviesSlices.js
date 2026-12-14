@@ -1,7 +1,8 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import axios from "axios";
+import { MOVIES_API_URL } from "../../config/api";
 
-const URL = "http://localhost:3000/movies";
+const URL = MOVIES_API_URL;
 
 export const fetchMovies = createAsyncThunk("movies/fetchMovies", async () => {
   const res = await axios.get(URL);
